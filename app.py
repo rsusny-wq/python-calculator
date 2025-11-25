@@ -34,3 +34,7 @@ def index():
 if __name__ == '__main__':
     # Enable debug mode for development
     app.run(debug=True)
+
+# Expose app for Vercel
+app = app
+
